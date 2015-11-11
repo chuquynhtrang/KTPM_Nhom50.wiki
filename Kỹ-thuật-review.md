@@ -1,10 +1,12 @@
 
-Nhóm 50:
-*1. Chu Quỳnh Trang
-*2. Bùi Thị Bích Thảo
-*3. Trịnh Hữu Huy
-*4. Bùi Thị Hoa
-*5. Nguyễn Khắc Bình 
+### Nhóm 50:
+1. Chu Quỳnh Trang
+2. Bùi Thị Bích Thảo
+3. Trịnh Hữu Huy
+4. Bùi Thị Hoa
+5. Nguyễn Khắc Bình 
+
+***
 
 # Kỹ thuật review
 Định nghĩa: là kỹ thuật là work product được phân chia cho reviewer để kiểm tra và phản hồi.
