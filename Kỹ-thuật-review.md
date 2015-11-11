@@ -11,25 +11,40 @@
 # Kỹ thuật review
 Định nghĩa: là kỹ thuật là work product được phân chia cho reviewer để kiểm tra và phản hồi.
 Phân loại: có 4 kỹ thuật review là:
-1. Informal Review : không hình thức
+
+***
+
+**1. Informal Review : không hình thức**
 o	Trao đổi ngoài lề
 o	Kiềm tra cho bạn
 o	Lập trình theo cặp
-2. Peer Review : thuộc semi formal review (bán hình thức)
+
+***
+
+**2. Peer Review : thuộc semi formal review (bán hình thức)**
 o	Chủ trì bởi người điều phối (không phải tác giả): Đồng nghiệp (Peer) / Chuyên gia (Technical expert)
 o	Cuộc họp thảo luận nhằm đạt được sự đồng thuận về vấn đề kỹ thuật.
 o	Người tham gia : là người có kiến thức về vấn đề đó: Kiến trúc sư, trưởng thiết kế, thành viên chủ chốt
-3. Walkthrough : lần bước, thuộc semi formal review
+
+***
+
+**3. Walkthrough : lần bước, thuộc semi formal review**
 o	Chủ trì bởi tác giả của tài liệu / mã nguồn.
 o	Tài liệu / mã nguồn được giải thích từng bước, nhằm : Đạt sự hiểu rõ, sự đồng thuận, thu thập thông tin/ phản hồi như thảo luận, đề xuất, góp ý
 o	Người tham gia : 
 - Trong hoặc ngoài nhóm : đề xuất sửa chữa tốt hơn
 - Trong hoặc ngoài ngành: nhiều ý kiến hơn, hỗ trợ lẫn nhau.
-4. Inspection : 
+
+***
+
+**4. Inspection :** 
 o	Là loại rà soát hình thức nhất (Formal Review)  Theo quy trình các bước
 o	Chủ trì bởi người điều phối đã được đào tạo
 o	Tài liệu/ mã nguồn được rà soát theo các luật (rules) và danh sách cần kiểm tra (checklist). Tất cả các sai sót được lập văn bản.
 o	Người tham gia : phân rõ vai trò của người tham gia trong quy trình.
+
+***
+
 ### Kỹ thuật sử dụng: inspection
 Danh sách các lỗi cần kiểm tra:
 Structure
@@ -75,8 +90,8 @@ Defensive Programming
 ❏ Are all files and devices are left in the correct state upon program termination?
 ### Tiến trình inspection:
 1. Planning: lập kế hoạch
-2. Kick-off: khởi đầu
-3. Preparation: chuẩn bị 
+1. Kick-off: khởi đầu
+1. Preparation: chuẩn bị 
 - Review meeting: Họp xét duyệt
 - Rework: Làm lại
 - Follow up: Tiếp tục
