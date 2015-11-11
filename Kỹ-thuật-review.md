@@ -50,7 +50,7 @@ Danh sách các lỗi cần kiểm tra:
 
 ***
 
-1. _Structure_
+a. _Structure_
 - Does the code completely and correctly implement the design?
 - Does the code conform to any pertinent coding standards?
 - Is the code well-structured, consistent in style, and consistently formatted?
@@ -64,20 +64,20 @@ Danh sách các lỗi cần kiểm tra:
 
 ***
 
-1. _Documentation_
+b. _Documentation_
 - Is the code clearly and adequately documented with an easy-to-maintain commenting style?
 - Are all comments consistent with the code?
 
 ***
 
-1. _Variables_
+c. _Variables_
 - Are all variables properly defined with meaningful, consistent, and clear names?
 - Do all assigned variables have proper type consistency or casting?
 - Are there any redundant or unused variables?
 
 ***
 
-1. _Arithmetic Operations_
+d. _Arithmetic Operations_
 - Does the code avoid comparing floating-point numbers for equality?
 - Does the code systematically prevent rounding errors?
 - Does the code avoid additions and subtractions on numbers with greatly different magnitudes?
@@ -85,7 +85,7 @@ Danh sách các lỗi cần kiểm tra:
 
 ***
 
-1. _Loops and Branches_
+e. _Loops and Branches_
 - Are all loops, branches, and logic constructs complete, correct, and properly nested?
 - Are the most common cases tested first in IF- -ELSEIF chains?
 - Are all cases covered in an IF- -ELSEIF or CASE block, including ELSE or DEFAULT clauses?
@@ -97,7 +97,7 @@ Danh sách các lỗi cần kiểm tra:
 
 ***
 
-1. _Defensive Programming_
+f. _Defensive Programming_
 - Are indexes, pointers, and subscripts tested against array, record, or file bounds?
 - Are imported data and input arguments tested for validity and completeness?
 - Are all output variables assigned?
