@@ -47,6 +47,9 @@ Phân loại: có 4 kỹ thuật review là:
 
 ### Kỹ thuật sử dụng: inspection
 Danh sách các lỗi cần kiểm tra:
+
+***
+
 1. _Structure_
 - Does the code completely and correctly implement the design?
 - Does the code conform to any pertinent coding standards?
@@ -58,18 +61,30 @@ Danh sách các lỗi cần kiểm tra:
 - Is storage use efficient?
 - Are symbolic used rather than “magic number” constants or string constants?
 - Are any modules excessively complex and should be restructured or split into multiple routines?
+
+***
+
 1. _Documentation_
 - Is the code clearly and adequately documented with an easy-to-maintain commenting style?
 - Are all comments consistent with the code?
+
+***
+
 1. _Variables_
 - Are all variables properly defined with meaningful, consistent, and clear names?
 - Do all assigned variables have proper type consistency or casting?
 - Are there any redundant or unused variables?
+
+***
+
 1. _Arithmetic Operations_
 - Does the code avoid comparing floating-point numbers for equality?
 - Does the code systematically prevent rounding errors?
 - Does the code avoid additions and subtractions on numbers with greatly different magnitudes?
 - Are divisors tested for zero or noise?
+
+***
+
 1. _Loops and Branches_
 - Are all loops, branches, and logic constructs complete, correct, and properly nested?
 - Are the most common cases tested first in IF- -ELSEIF chains?
@@ -79,6 +94,9 @@ Danh sách các lỗi cần kiểm tra:
 - Are indexes or subscripts properly initialized, just prior to the loop?
 - Can any statements that are enclosed within loops be placed outside the loops?
 - Does the code in the loop avoid manipulating the index variable or using it upon exit from the loop?
+
+***
+
 1. _Defensive Programming_
 - Are indexes, pointers, and subscripts tested against array, record, or file bounds?
 - Are imported data and input arguments tested for validity and completeness?
@@ -88,6 +106,9 @@ Danh sách các lỗi cần kiểm tra:
 - Are timeouts or error traps used for external device accesses?
 - Are files checked for existence before attempting to access them?
 - Are all files and devices are left in the correct state upon program termination?
+
+***
+
 ### Tiến trình inspection:
 1. Planning: lập kế hoạch
 2. Kick-off: khởi đầu
