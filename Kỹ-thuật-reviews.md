@@ -8,9 +8,9 @@
 
 ***
 
-# Kỹ thuật review
+# Kỹ thuật reviews
 Định nghĩa: là kỹ thuật là work product được phân chia cho reviewer để kiểm tra và phản hồi.
-Phân loại: có 4 kỹ thuật review là:
+Phân loại: có 4 kỹ thuật reviews là:
 
 ***
 
