@@ -113,6 +113,6 @@ f. _Defensive Programming_
 1. Planning: lập kế hoạch
 2. Kick-off: khởi đầu
 3. Preparation: chuẩn bị 
-3.1. Review meeting: Họp xét duyệt
-3.2. Rework: Làm lại
-3.3. Follow up: Tiếp tục
+*3.1. Review meeting: Họp xét duyệt
+*3.2. Rework: Làm lại
+*3.3. Follow up: Tiếp tục
